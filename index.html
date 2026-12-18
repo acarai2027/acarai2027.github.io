@@ -15,7 +15,17 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#C8102E">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
+  #carga{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#D41835,#8E0A1F 75%);transition:opacity .5s ease}
+  #carga.fora{opacity:0;pointer-events:none}
+  #carga div{text-align:center}
+  #carga img{width:96px;height:96px;animation:bate 1.5s ease-in-out infinite;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+  #carga p{margin:18px 0 0;color:#fff;font:600 13px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+  @keyframes bate{0%,100%{transform:scale(1)}12%{transform:scale(1.1)}24%{transform:scale(1)}36%{transform:scale(1.07)}52%{transform:scale(1)}}
+  @media (prefers-reduced-motion:reduce){#carga img{animation:none}}
   html,body{margin:0;height:100%;background:#fff}
   iframe{display:block;border:0;width:100%;height:100vh;height:100dvh}
   .alt{position:fixed;inset:auto 0 0 0;padding:8px;text-align:center;font:14px system-ui,sans-serif;background:#fff;display:none}
@@ -23,7 +33,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsClub", "name": "Sociedade de Desportos Acaraí", "alternateName": ["Sociedade Acaraí", "S.D. Acaraí", "Clube Acaraí"], "slogan": "O Clube do Coração de Todos", "url": "https://sociedadeacarai.com.br/", "description": "Clube social e esportivo em Jaraguá do Sul/SC, com piscinas térmica, semi-olímpica e externa, sauna, academia, natação, hidroginástica, pilates, capoeira, ballet infantil, futebol e espaços para festas. Planos de sócio, ficha de adesão online e inscrição em exames com Pix.", "telephone": "+55-47-3275-2066", "email": "clubeacarai@gmail.com", "taxID": "82.739.459/0001-76", "address": {"@type": "PostalAddress", "streetAddress": "Rua João Manoel Lopes Braga, 315", "addressLocality": "Jaraguá do Sul", "addressRegion": "SC", "postalCode": "89253-200", "addressCountry": "BR"}, "areaServed": "Jaraguá do Sul", "hasMap": "https://www.google.com/maps/search/?api=1&query=Rua+Jo%C3%A3o+Manoel+Lopes+Braga+315+Jaragu%C3%A1+do+Sul+SC", "sameAs": ["https://www.instagram.com/sociedadeacarai/", "https://www.facebook.com/sociedadeacarai"], "contactPoint": {"@type": "ContactPoint", "telephone": "+55-47-99738-2947", "contactType": "customer service", "availableLanguage": "Portuguese"}}</script>
 </head>
 <body>
-<iframe src="https://script.google.com/macros/s/AKfycbzQ8BcJwKWY_h3Ca0e6DVUeEXwg0SMcdWA-ChxsoHpiv-S6Y-ZFayt-MN_Z2iqM9NZU/exec" title="Sociedade de Desportos Acaraí" allow="clipboard-write; fullscreen" allowfullscreen></iframe>
+<div id="carga"><div><img src="/favicon.png" alt=""><p>O Clube do Coração de Todos</p></div></div>
+<iframe id="site" src="https://script.google.com/macros/s/AKfycbzQ8BcJwKWY_h3Ca0e6DVUeEXwg0SMcdWA-ChxsoHpiv-S6Y-ZFayt-MN_Z2iqM9NZU/exec" title="Sociedade de Desportos Acaraí" allow="clipboard-write; fullscreen" allowfullscreen></iframe>
+<script>(function(){var f=document.getElementById('site'),c=document.getElementById('carga'),feito=0;if(location.hash){f.src=f.src.split('#')[0]+location.hash;}function ok(){if(feito)return;feito=1;setTimeout(function(){c.className='fora';},400);}f.addEventListener('load',ok);setTimeout(ok,9000);})();</script>
 <noscript><p class="alt" style="display:block"><a href="https://script.google.com/macros/s/AKfycbzQ8BcJwKWY_h3Ca0e6DVUeEXwg0SMcdWA-ChxsoHpiv-S6Y-ZFayt-MN_Z2iqM9NZU/exec">Abrir o site da Sociedade Acaraí</a></p></noscript>
 </body>
 </html>
